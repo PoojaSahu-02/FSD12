@@ -12,4 +12,10 @@ what is Component (how to render component)
 what is props
 passing all type of props(Number,string,array,object,array of object,json)
 props drilling
+what is hooks
+useState
+fetching data from api (useEffect)
+axios
+Controlled component 
+uncontrolled component
 

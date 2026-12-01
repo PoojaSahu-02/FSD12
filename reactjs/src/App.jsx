@@ -1,14 +1,21 @@
-import Nav from "./component/Nav"
-import Home from "./component/Home"
-import Footer from "./component/Footer"
+// import Nav from "./component/Nav"
+// import Home from "./component/Home"
+// import Footer from "./component/Footer"
 // import Props from "./component/Props"
 // import A from "./component/A"
 // import Counter from "./component/Counter"
-import Card1 from "./component/Card1"
+// import Card1 from "./component/Card1"
 import './App.css'
-import NavBar from "./component/NavBar"
-import FetchData from "./component/FetchData"
+// import NavBar from "./component/NavBar"
+// import FetchData from "./component/FetchData"
+// import FetchData1 from "./component/FetchData1"
+// import Uncontrolled from "./component/Uncontrolled"
+// import Controlled from "./component/Controlled"
+import { createContext } from 'react'
+export const userContext = createContext()
+import X from './component/X.jsx'
 function App(){
+
 //   let users =  [
 //   {
 //     id: 1,
@@ -101,6 +108,12 @@ function App(){
 
   return(
     <div>
+
+<userContext.Provider value = "helooooo">
+  <X></X>
+</userContext.Provider>
+
+
       {/* <Nav data = "hii" name="john"></Nav> 
       <Home></Home>
        <Footer></Footer> */}
@@ -115,7 +128,10 @@ function App(){
       {/* <NavBar></NavBar>
       
       <Card1></Card1> */}
-      <FetchData></FetchData>
+      {/* <FetchData></FetchData> */}
+      {/* <FetchData1></FetchData1> */}
+      {/* <Uncontrolled></Uncontrolled> */}
+      {/* <Controlled></Controlled> */}
     </div>
   )
 }
