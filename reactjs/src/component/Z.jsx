@@ -1,13 +1,11 @@
-import React from 'react'
-import { useContext } from 'react'
-import { userContext } from '../App' 
-const Z = () => {
-   let val =  useContext(userContext)
-  return (
-    <div>
-      <h1>{val}</h1>
-    </div>
-  )
-}
-
-export default Z
+// import { useContext } from "react"
+// import { userContext } from "../App"
+// const Z = ()=>{
+    // let data = useContext(userContext)
+//     return(
+//         <>
+//         <h1>Z component {data}</h1>
+//         </>
+//     )
+// }
+// export default Z

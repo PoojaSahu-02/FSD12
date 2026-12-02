@@ -1,11 +1,10 @@
-import React from 'react'
 import Z from './Z'
-const Y = () => {
-  return (
-    <div>
-      <Z></Z>
-    </div>
-  )
+const Y = ()=>{
+    return(
+        <>
+        <h1>Y component</h1>
+        <Z></Z>
+        </>
+    )
 }
-
 export default Y

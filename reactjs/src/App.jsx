@@ -1,19 +1,25 @@
 // import Nav from "./component/Nav"
-// import Home from "./component/Home"
-// import Footer from "./component/Footer"
+import Home from "./component/Home"
+import About from "./component/About.jsx"
+import Contact from "./component/Contact.jsx"
+import Service from "./component/Service.jsx"
+import Login from "./component/Login.jsx"
+import Signup from "./component/Signup.jsx"
+import Footer from "./component/Footer"
 // import Props from "./component/Props"
 // import A from "./component/A"
 // import Counter from "./component/Counter"
 // import Card1 from "./component/Card1"
 import './App.css'
-// import NavBar from "./component/NavBar"
+import NavBar from "./component/NavBar"
 // import FetchData from "./component/FetchData"
 // import FetchData1 from "./component/FetchData1"
 // import Uncontrolled from "./component/Uncontrolled"
 // import Controlled from "./component/Controlled"
-import { createContext } from 'react'
-export const userContext = createContext()
-import X from './component/X.jsx'
+// import X from './component/X.jsx'
+// import { createContext } from 'react'
+// export const userContext = createContext()
+import {BrowserRouter,Routes,Route} from 'react-router-dom'
 function App(){
 
 //   let users =  [
@@ -109,9 +115,26 @@ function App(){
   return(
     <div>
 
-<userContext.Provider value = "helooooo">
-  <X></X>
-</userContext.Provider>
+<BrowserRouter>
+<NavBar></NavBar>
+<Routes>
+<Route path='/' element={<Home></Home>}></Route>
+<Route path='/about' element={<About></About>}></Route>
+<Route path='/contact' element={<Contact></Contact>}></Route>
+<Route path='/service' element={<Service></Service>}></Route>
+<Route path='/login' element={<Login></Login>}></Route>
+<Route path='/signup' element={<Signup></Signup>}></Route>
+</Routes>
+<Footer></Footer>
+</BrowserRouter>
+
+
+
+
+      {/* <userContext.Provider value={"hii"}>
+      <X ></X>
+      </userContext.Provider> */}
+
 
 
       {/* <Nav data = "hii" name="john"></Nav> 
@@ -125,9 +148,9 @@ function App(){
         {/* <Props users = {data}></Props> */}
       {/* <A data = "hello"></A> */}
       {/* <Counter></Counter> */}
-      {/* <NavBar></NavBar>
+       {/* <NavBar></NavBar> */}
       
-      <Card1></Card1> */}
+     {/* <Card1></Card1> */}
       {/* <FetchData></FetchData> */}
       {/* <FetchData1></FetchData1> */}
       {/* <Uncontrolled></Uncontrolled> */}

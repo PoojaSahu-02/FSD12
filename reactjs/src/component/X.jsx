@@ -1,11 +1,10 @@
-import React from 'react'
-import Y from './Y'
-const X = () => {
-  return (
-    <div>
-      <Y></Y>
-    </div>
-  )
+import Y from "./Y"
+const X = ()=>{
+    return(
+        <>
+        <h1>X component </h1>
+        <Y></Y>
+        </>
+    )
 }
-
 export default X
