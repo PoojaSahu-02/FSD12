@@ -6,7 +6,7 @@ const createEmp = async (req, res) => {
     res.status(201).json({
       success: true,
       message: "employee created successfully",
-      data,
+     data
     });
   } catch (err) {
     res.status(500).json({
@@ -22,7 +22,7 @@ const getAllEmp = async (req, res) => {
     res.status(200).json({
       success: true,
       message: "employee fetched successfully",
-      data,
+     data
     });
   } catch (err) {
     res.status(500).json({
@@ -38,7 +38,7 @@ const getEmpById = async (req, res) => {
     res.status(200).json({
       success: true,
       message: "employee fetched successfully",
-      data,
+     data
     });
   } catch (err) {
     res.status(500).json({
@@ -54,7 +54,7 @@ const upadteEmp = async (req, res) => {
     res.status(200).json({
       success: true,
       message: "employee updated successfully",
-      data,
+     data
     });
   } catch (err) {
     res.status(500).json({
@@ -70,7 +70,7 @@ const deleteEmp = async (req, res) => {
     res.status(200).json({
       success: true,
       message: "employee deleted successfully",
-      data,
+    data
     });
   } catch (err) {
     res.status(500).json({

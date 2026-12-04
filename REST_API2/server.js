@@ -4,8 +4,11 @@ require("dotenv").config();
 const connectDB = require("./config/db");
 const empRouter = require("./routes/empRoutes");
 const path = require("path");
+const cors = require('cors')
 const PORT = process.env.PORT || 5000;
+
 connectDB();
+app.use(cors())
 app.use(express.static(path.join("public", "HTML")));
 app.set("views", "./views");
 app.set("view engine", "ejs");
