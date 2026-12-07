@@ -12,7 +12,7 @@ const CreateEmp = () => {
   let postData = async () => {
     let payload = { name, email, contact, age, salary };
     try {
-      await axios.post("http://localhost:3000/api/v1/emp", payload);
+      await axios.post("https://ems-5rml.onrender.com/api/v1/emp", payload);
     } catch (err) {
       console.log(err);
     }
