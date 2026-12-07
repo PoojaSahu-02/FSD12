@@ -1,6 +1,7 @@
 import React from 'react'
 import { useState, useEffect } from 'react'
 import { useParams } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import axios from 'axios'
 
 const AllEmp = () => {
@@ -49,7 +50,7 @@ let {id} = useParams()
                 </tr>
                 <tr className="flex gap-3 pt-4 border-t border-gray-100">
                   <button className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium py-2 px-4 rounded-lg transition duration-150 cursor-pointer">
-                    Edit
+                    <Link to={`/edit/${ele._id}`}>Edit</Link>
                   </button>
                   <button className="flex-1 bg-red-600 hover:bg-red-700 text-white text-sm font-medium py-2 px-4 rounded-lg transition duration-150 cursor-pointer"
                     onClick={()=>{deleteHandler(ele._id)}}>

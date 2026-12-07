@@ -7,6 +7,7 @@ import AllEmp from './component/AllEmp'
 import Login from './component/Login'
 import Signup from './component/Signup'
 import Footer from './component/Footer'
+import EditEmp from './component/EditEmp'
 const App = () => {
   return (
     <div>
@@ -18,6 +19,7 @@ const App = () => {
         <Route path='/employees' element={<AllEmp></AllEmp>}></Route>
         <Route path='/login' element={<Login></Login>}></Route>
         <Route path='/signup' element={<Signup></Signup>}></Route>
+        <Route path='/edit/:id' element={<EditEmp></EditEmp>}></Route>
       </Routes>
       <Footer></Footer>
       </BrowserRouter>
