@@ -13,7 +13,7 @@ const EditEmp = () => {
   let navigator = useNavigate();
 
   let getdata = async () => {
-    let response = await axios.get(`https://ems-5rml.onrender.com/api/v1/emp/${id}`);
+    let response = await axios.get(`https://employee-management-system-1etx.onrender.com/api/v1/emp/${id}`);
     let emp = response.data.data;
     setName(emp.name);
     setEmail(emp.email);
@@ -34,7 +34,7 @@ const EditEmp = () => {
     e.preventDefault();
     let payload = { name, email, contact, age, salary };
     // console.log(name, email, contact, age, salary);
-    await axios.put(`https://ems-5rml.onrender.com/api/v1/emp/${id}`, payload);
+    await axios.put(`https://employee-management-system-1etx.onrender.com/api/v1/emp/${id}`, payload);
     navigator("/employees");
   };
 

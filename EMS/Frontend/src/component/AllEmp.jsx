@@ -8,7 +8,7 @@ const AllEmp = () => {
   let [employees, setEmployees] = useState([])
 let {id} = useParams()
   let getData = (async () => {
-    let response = await axios.get('https://ems-5rml.onrender.com/api/v1/emp')
+    let response = await axios.get('https://employee-management-system-1etx.onrender.com/api/v1/emp')
     setEmployees(response.data.data)
     // console.log(response.data.data)
   })
@@ -23,7 +23,7 @@ let {id} = useParams()
   })
 
   let deleteHandler = async(id)=>{
-    await axios.delete(`https://ems-5rml.onrender.com/api/v1/emp/${id}`)
+    await axios.delete(`https://employee-management-system-1etx.onrender.com/api/v1/emp/${id}`)
   }
 
   return (
